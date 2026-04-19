@@ -1,0 +1,10 @@
+{
+  "keys": [
+    {
+      "kty": "oct",
+      "k": "QYp8KhX1kKk5mIb-ruQlVw",
+      "kid": "TCMN7H9qS_pq0Kpz_3kjdA"
+    }
+  ],
+  "type": "temporary"
+}
